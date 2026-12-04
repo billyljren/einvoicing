@@ -418,7 +418,7 @@ class UblWriterLHDN extends AbstractWriter {
      * @param string $currency Currency code
      */
     private function addAmountNode(UXML $parent, string $name, float $amount, string $currency) {
-        $parent->add($name, (string) $amount, ['currencyID' => $currency]);
+        $parent->add($name, number_format((float) $amount, 2, '.', ''), ['currencyID' => $currency]);
     }
 
 
